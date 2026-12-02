@@ -77,7 +77,7 @@ This repository, the OpenMOVR website.
 - **Hosting**: GitHub Pages
 
 ### movr-datahub-analytics
-Python package for analyzing MOVR DataHub (2019-2025) registry data.
+Python package for analyzing MOVR DataHub (2018-2025) registry data.
 
 - **Tech**: Python, pandas, PyArrow
 - **Repository**: [github.com/OpenMOVR/movr-datahub-analytics](https://github.com/OpenMOVR/movr-datahub-analytics)
