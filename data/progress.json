@@ -6,7 +6,7 @@
       "when": "2019 – 2025",
       "title": "MOVR Data Hub (MOVR 1.0)",
       "status": "done",
-      "text": "MDA's registry across 7 diseases and 60 sites. Data collection ended in 2025; the data remains available for approved research."
+      "text": "MDA's registry across 7 diseases and 58 sites. Data collection ended in 2025; the data remains available for approved research."
     },
     {
       "when": "2025 – 2026",
@@ -104,7 +104,7 @@
         "label": "clinical encounters"
       },
       {
-        "value": 60,
+        "value": 58,
         "label": "participating sites"
       },
       {
