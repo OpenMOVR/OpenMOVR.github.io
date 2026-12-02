@@ -6,7 +6,7 @@
       "when": "2019 – 2025",
       "title": "MOVR Data Hub (MOVR 1.0)",
       "status": "done",
-      "text": "MDA's registry across 7 diseases and 58 sites. Data collection ended in 2025; the data remains available for approved research."
+      "text": "MDA's registry across 7 diseases and 59 sites. Data collection ended in 2025; the data remains available for approved research."
     },
     {
       "when": "2025 – 2026",
@@ -89,46 +89,46 @@
   },
   "movr1": {
     "title": "MOVR Data Hub (MOVR 1.0)",
-    "population": "MDA MOVR Data Hub Study participants with validated enrollment (a record in demographics, diagnosis and encounters), excluding USNDR legacy participants",
+    "population": "MDA MOVR Data Hub Study participants with validated enrollment (a record in demographics, diagnosis and encounters) and at least one visit from January 1, 2019, including participants carried over from USNDR",
     "data_through": "2025-03-25",
-    "computed": "2026-09-28",
-    "source": "OpenMOVR App v0.3.0, Community Snapshot",
+    "computed": "2026-12-02",
+    "source": "OpenMOVR App v0.5.0, Community Snapshot",
     "source_url": "https://openmovr-gen1.streamlit.app/Community_Snapshot",
     "stats": [
       {
-        "value": 3444,
+        "value": 3743,
         "label": "participants"
       },
       {
-        "value": 10489,
+        "value": 12799,
         "label": "clinical encounters"
       },
       {
-        "value": 58,
+        "value": 59,
         "label": "participating sites"
       },
       {
-        "value": 1480,
+        "value": 1763,
         "label": "with 3 or more encounters",
-        "detail": "43% of 3,444 participants"
+        "detail": "47% of 3,743 participants"
       }
     ],
     "by_disease": [
       {
         "name": "ALS",
-        "count": 1652
+        "count": 1786
       },
       {
         "name": "DMD",
-        "count": 688
+        "count": 799
       },
       {
         "name": "SMA",
-        "count": 524
+        "count": 555
       },
       {
         "name": "LGMD",
-        "count": 210
+        "count": 209
       },
       {
         "name": "FSHD",
@@ -136,7 +136,7 @@
       },
       {
         "name": "BMD",
-        "count": 149
+        "count": 173
       },
       {
         "name": "Pompe",
