@@ -92,7 +92,7 @@
     "population": "MDA MOVR Data Hub Study participants with validated enrollment (a record in demographics, diagnosis and encounters) and at least one visit from January 1, 2019, including participants carried over from USNDR",
     "data_through": "2025-03-25",
     "computed": "2026-12-02",
-    "source": "OpenMOVR App v0.5.0, Community Snapshot",
+    "source": "OpenMOVR App v0.6.0, Community Snapshot",
     "source_url": "https://openmovr-gen1.streamlit.app/Community_Snapshot",
     "stats": [
       {

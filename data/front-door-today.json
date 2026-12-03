@@ -29,5 +29,5 @@
     { "name": "BMD",   "participants": 173 },
     { "name": "Pompe", "participants": 37 }
   ],
-  "footnote": "MOVR Data Hub: participants with validated enrollment and data from January 1, 2019, including those carried over from USNDR; enrollment through March 25, 2025; computed December 2, 2026 (OpenMOVR App v0.5.0). Pilot: MOVR 2.0 pilot participants, SMA, DMD and LGMD, 2025 – 2026, shown as a range."
+  "footnote": "MOVR Data Hub: participants with validated enrollment and data from January 1, 2019, including those carried over from USNDR; enrollment through March 25, 2025; computed December 2, 2026 (OpenMOVR App v0.6.0). Pilot: MOVR 2.0 pilot participants, SMA, DMD and LGMD, 2025 – 2026, shown as a range."
 }
