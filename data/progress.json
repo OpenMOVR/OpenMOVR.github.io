@@ -89,18 +89,18 @@
   },
   "movr1": {
     "title": "MOVR Data Hub (MOVR 1.0)",
-    "population": "MDA MOVR Data Hub Study participants with validated enrollment (a record in demographics, diagnosis and encounters) and at least one visit from January 1, 2019, including participants carried over from USNDR",
+    "population": "MOVR Data Hub with USNDR Linked, Release 1.0. MDA MOVR Data Hub Study participants with at least one visit from January 1, 2019, each counted once, with linked USNDR history",
     "data_through": "2025-03-25",
-    "computed": "2026-12-02",
-    "source": "OpenMOVR App v0.6.0, Community Snapshot",
+    "computed": "2026-12-18",
+    "source": "OpenMOVR App v1.0.0 (Data Release 1.0), Community Snapshot",
     "source_url": "https://openmovr-gen1.streamlit.app/Community_Snapshot",
     "stats": [
       {
-        "value": 3743,
+        "value": 3710,
         "label": "participants"
       },
       {
-        "value": 12799,
+        "value": 13006,
         "label": "clinical encounters"
       },
       {
@@ -108,35 +108,35 @@
         "label": "participating sites"
       },
       {
-        "value": 1763,
+        "value": 1793,
         "label": "with 3 or more encounters",
-        "detail": "47% of 3,743 participants"
+        "detail": "48% of 3,710 participants"
       }
     ],
     "by_disease": [
       {
         "name": "ALS",
-        "count": 1786
+        "count": 1770
       },
       {
         "name": "DMD",
-        "count": 799
+        "count": 791
       },
       {
         "name": "SMA",
-        "count": 555
+        "count": 550
       },
       {
         "name": "LGMD",
-        "count": 209
+        "count": 208
       },
       {
         "name": "FSHD",
-        "count": 184
+        "count": 183
       },
       {
         "name": "BMD",
-        "count": 173
+        "count": 171
       },
       {
         "name": "Pompe",

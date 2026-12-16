@@ -15,19 +15,19 @@
     { "id": "bio",    "name": "Biospecimens",      "status": "future" }
   ],
   "kpis": [
-    { "value": "3,743", "label": "MOVR Data Hub participants" },
+    { "value": "3,710", "label": "MOVR Data Hub participants" },
     { "value": "100+", "label": "MOVR 2.0 pilot participants consented" },
     { "value": "Q1 2027", "label": "MOVR 2.0 recruitment opens" }
   ],
   "bars_title": "MOVR Data Hub participants by disease",
   "diseases": [
-    { "name": "ALS",   "participants": 1786 },
-    { "name": "DMD",   "participants": 799 },
-    { "name": "SMA",   "participants": 555 },
-    { "name": "LGMD",  "participants": 209 },
-    { "name": "FSHD",  "participants": 184 },
-    { "name": "BMD",   "participants": 173 },
+    { "name": "ALS",   "participants": 1770 },
+    { "name": "DMD",   "participants": 791 },
+    { "name": "SMA",   "participants": 550 },
+    { "name": "LGMD",  "participants": 208 },
+    { "name": "FSHD",  "participants": 183 },
+    { "name": "BMD",   "participants": 171 },
     { "name": "Pompe", "participants": 37 }
   ],
-  "footnote": "MOVR Data Hub: participants with validated enrollment and data from January 1, 2019, including those carried over from USNDR; enrollment through March 25, 2025; computed December 2, 2026 (OpenMOVR App v0.6.0). Pilot: MOVR 2.0 pilot participants, SMA, DMD and LGMD, 2025 – 2026, shown as a range."
+  "footnote": "MOVR Data Hub: MOVR Data Hub with USNDR Linked, Release 1.0 (December 2026). Participants with a visit from January 1, 2019, each counted once, with linked USNDR history. Data to April 1, 2025, OpenMOVR App v1.0.0. Pilot: MOVR 2.0 pilot participants, SMA, DMD and LGMD, 2025 to 2026, shown as a range."
 }
