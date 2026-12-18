@@ -3,13 +3,13 @@
   "updated": "2026-11-19",
   "milestones": [
     {
-      "when": "2019 – 2025",
+      "when": "2019 to 2025",
       "title": "MOVR Data Hub (MOVR 1.0)",
       "status": "done",
       "text": "MDA's registry across 7 diseases and 59 sites. Data collection ended in 2025; the data remains available for approved research."
     },
     {
-      "when": "2025 – 2026",
+      "when": "2025 to 2026",
       "title": "MOVR Data Platform (MOVR 2.0) pilot",
       "status": "done",
       "text": "Families living with SMA, DMD and LGMD tested competing platforms side by side. Enrollment is closed."
@@ -30,7 +30,7 @@
   "pilot": {
     "title": "MOVR Data Platform pilot evaluation",
     "intro": "In this pilot evaluation phase, families living with SMA, DMD and LGMD walked through every step of joining the MOVR Data Platform from home, on three platforms run side by side. Enrollment is closed.",
-    "population": "Participants in the MOVR Data Platform pilot evaluation phase (SMA, DMD and LGMD), 2025 – 2026. Pilot participant counts are shown as ranges",
+    "population": "Participants in the MOVR Data Platform pilot evaluation phase (SMA, DMD and LGMD), 2025 to 2026. Pilot participant counts are shown as ranges",
     "source": "MOVR team pilot records, reported November 2026",
     "stats": [
       {
