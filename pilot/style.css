@@ -902,3 +902,36 @@ footer a {
         font-size: 1.1em;
     }
 }
+
+/* LINK BACK TO OPENMOVR, AND THE STATUS BANNER */
+.sticky-nav a.nav-home {
+    background: var(--mda-gold);
+    color: #10265a;
+    padding: 8px 16px;
+    border-radius: 4px;
+    font-weight: 700;
+}
+
+.sticky-nav a.nav-home:hover {
+    background: #10265a;
+    color: var(--white);
+}
+
+.status-banner {
+    background: #10265a;
+    color: var(--white);
+    text-align: center;
+    padding: 12px 20px;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.status-banner strong {
+    color: var(--mda-gold);
+}
+
+.status-banner a {
+    color: var(--mda-gold);
+    font-weight: 700;
+    white-space: nowrap;
+}
