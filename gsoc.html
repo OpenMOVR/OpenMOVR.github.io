@@ -46,14 +46,14 @@
     <main id="main">
         <section class="page-hero">
             <div class="container">
-                <span class="eyebrow">Google Summer of Code · 2027 to be announced</span>
+                <span class="eyebrow">Google Summer of Code 2027 · OpenMOVR is applying</span>
                 <h1>Build open source tools for neuromuscular disease research</h1>
                 <p class="lede">Spend a summer making twelve years of MOVR registry data easier for researchers to use, mentored by the team that runs the registry. GSoC is one of several ways to <a href="contribute.html" style="color: var(--gold);">contribute to OpenMOVR</a>.</p>
                 <div class="btn-group">
                     <a href="#projects" class="btn btn-accent btn-lg">See project ideas <span class="arrow" aria-hidden="true">→</span></a>
                     <a href="#apply" class="btn btn-ghost-light btn-lg">How to apply</a>
                 </div>
-                <p class="hero-note">The 2026 program has ended. Plans for GSoC 2027 will be announced here. Project ideas below stay open for anyone who wants to start early.</p>
+                <p class="hero-note">Organization applications open January 18, 2027 and close February 2, 2027. The three project ideas below are open now, so you can start early.</p>
             </div>
         </section>
 
@@ -83,148 +83,174 @@
                 <div class="section-header">
                     <span class="eyebrow">Project ideas</span>
                     <h2>Where you can contribute</h2>
-                    <p>Our priority is making MOVR's legacy data easy for researchers anywhere to access and analyze.</p>
+                    <p>Our priority is making MOVR Data Hub data easy for researchers anywhere to load, understand and analyze.</p>
                 </div>
 
-                <!-- Priority project -->
-                <article class="card project-card is-priority">
-                    <div class="card-header">
-                        <div class="project-meta">
-                            <span class="pill pill-soon">Priority project</span>
-                            <span class="difficulty-badge difficulty-intermediate">Intermediate</span>
-                        </div>
-                        <h3>MOVR Legacy DataHub Python library</h3>
-                        <p>Repository: <code>movr-datahub-analytics</code>. Create a pip-installable library that makes twelve years of MOVR registry data (2013–2025) easy for researchers, universities and data scientists to load and analyze.</p>
+                <aside class="gsoc-callout" id="gsoc-2027">
+                <span class="gsoc-callout-label">Google Summer of Code 2027</span>
+                <h3>OpenMOVR is applying as a mentoring organization</h3>
+                <ul class="gsoc-dates">
+                    <li><strong>January 18, 2027</strong>Organization applications open, 18:00 UTC (12:00 PM Central)</li>
+                    <li><strong>February 2, 2027</strong>Organization application deadline</li>
+                    <li><strong>After that</strong>Google announces accepted organizations, then contributor applications open</li>
+                </ul>
+                <p>Three projects, all built on MOVR Data Hub with USNDR Linked, Release 1.0. Contributors never see participant data. Every project runs on public figures, the public data dictionary or synthetic data. You can start on any project now.</p>
+            </aside>
+
+            <!-- Project 1, priority -->
+            <article class="card project-card is-priority">
+                <div class="card-header">
+                    <div class="project-meta">
+                        <span class="pill pill-soon">Project 1, priority</span>
+                        <span class="difficulty-badge difficulty-intermediate">Intermediate</span>
                     </div>
-                    <div class="card-body">
-                        <div class="grid-2" style="gap: var(--space-6);">
-                            <div>
-                                <h4>What you'll build</h4>
-                                <ul class="check-list feature-list" style="margin-top: var(--space-3); columns: 1;">
-                                    <li>Simple data loading: <code>movr.load_dataset('ALS')</code></li>
-                                    <li>Disease modules for ALS, DMD, SMA, BMD, LGMD, FSHD and Pompe</li>
-                                    <li>Clean pandas DataFrames, ready for analysis</li>
-                                    <li>Longitudinal tools to follow disease progression</li>
-                                    <li>Plotting utilities and scikit-learn / PyTorch support</li>
-                                    <li>Jupyter tutorials and research templates</li>
-                                </ul>
-                            </div>
-                            <div>
-                                <h4>Example usage</h4>
-<pre style="margin-top: var(--space-3);"><code>pip install movr-datahub
-
-import movr_datahub as movr
-
-als = movr.load_dataset('ALS', include_longitudinal=True)
-print(f"Loaded {len(als)} ALS participants")
-
-progression = movr.analyze_progression(als, metric='ALSFRS_R')
-movr.plot_progression(progression, save='analysis.png')</code></pre>
-                            </div>
-                        </div>
-
-                        <div class="alert alert-info">
-                            <strong>Deliverables:</strong> a production package on PyPI, API documentation, 10+ tutorial notebooks covering common research questions, unit and integration tests, and worked example analyses.
-                        </div>
-
-                        <div class="tech-stack">
-                            <span class="tech-tag">Python</span><span class="tech-tag">pandas</span><span class="tech-tag">NumPy</span><span class="tech-tag">Matplotlib / Seaborn</span><span class="tech-tag">Jupyter</span><span class="tech-tag">PyPI packaging</span><span class="tech-tag">Clinical data</span>
-                        </div>
-
-                        <div class="btn-group">
-                            <a href="https://github.com/OpenMOVR/movr-datahub-analytics" class="btn btn-primary btn-sm" target="_blank" rel="noopener">GitHub repository</a>
-                            <a href="docs/movr-datahub-analytics.html" class="btn btn-outline btn-sm">Library docs</a>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- Established project -->
-                <h3 style="margin: var(--space-8) 0 var(--space-5);">Established project</h3>
-                <article class="card project-card">
-                    <div class="card-header">
-                        <div class="project-meta">
-                            <span class="pill pill-live">Live, v1.0.0</span>
-                            <span class="difficulty-badge difficulty-intermediate">Intermediate</span>
-                        </div>
-                        <h3>OpenMOVR App</h3>
-                        <p>Repository: <code>openmovr-app</code>. A deployed Streamlit app for exploring MOVR data, including the public Community Snapshot. Contributions go live and are used right away.</p>
-                    </div>
-                    <div class="card-body">
-                        <div class="grid-2" style="gap: var(--space-6);">
-                            <div>
-                                <h4>Already in place</h4>
-                                <ul class="check-list" style="margin-top: var(--space-3);">
-                                    <li>Community Snapshot with methods and citation guidance</li>
-                                    <li>Disease Explorer and cohort analysis</li>
-                                    <li>Curated data dictionary of 1,024 fields</li>
-                                    <li>Clinical analytics for DMD, LGMD, ALS and SMA</li>
-                                </ul>
-                            </div>
-                            <div>
-                                <h4>Where you can help</h4>
-                                <ul class="check-list" style="margin-top: var(--space-3);">
-                                    <li>New disease pages and cross-disease metrics</li>
-                                    <li>Better visualizations and accessibility</li>
-                                    <li>API expansion and live-mode performance</li>
-                                </ul>
-                            </div>
-                        </div>
-                        <div class="tech-stack">
-                            <span class="tech-tag">Python</span><span class="tech-tag">Streamlit</span><span class="tech-tag">Plotly</span><span class="tech-tag">pandas</span><span class="tech-tag">PyArrow</span>
-                        </div>
-                        <div class="btn-group">
-                            <a href="https://openmovr-gen1.streamlit.app/" class="btn btn-primary btn-sm" target="_blank" rel="noopener">Open the app</a>
-                            <a href="https://github.com/OpenMOVR/openmovr-app" class="btn btn-outline btn-sm" target="_blank" rel="noopener">GitHub repository</a>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- Supporting projects -->
-                <h3 style="margin: var(--space-8) 0 var(--space-5);">Supporting projects</h3>
-                <div class="grid-2">
-                    <article class="card">
-                        <span class="difficulty-badge difficulty-intermediate" style="align-self: flex-start;">Intermediate</span>
-                        <h3>FHIR data integration library</h3>
-                        <p>A Python library for FHIR R4 extraction and validation, mapped to MOVR's legacy data formats, preparing for EMR integration in MOVR 2.0.</p>
-                        <div class="tech-stack card-foot"><span class="tech-tag">Python</span><span class="tech-tag">FHIR</span><span class="tech-tag">Healthcare APIs</span></div>
-                    </article>
-                    <article class="card">
-                        <span class="difficulty-badge difficulty-advanced" style="align-self: flex-start;">Advanced</span>
-                        <h3>Hospitalization reason classifier</h3>
-                        <p>Classify hospitalization reasons from clinical notes into an FDA-reportable adverse event ontology, addressing the 58% of reasons currently recorded as "other".</p>
-                        <div class="tech-stack card-foot"><span class="tech-tag">Python</span><span class="tech-tag">NLP</span><span class="tech-tag">scikit-learn</span><span class="tech-tag">spaCy</span></div>
-                    </article>
-                    <article class="card">
-                        <span class="difficulty-badge difficulty-beginner" style="align-self: flex-start;">Beginner</span>
-                        <h3>Research API and developer portal</h3>
-                        <p>A documented API for aggregated MOVR insights, with authentication, rate limiting and client examples in several languages.</p>
-                        <div class="tech-stack card-foot"><span class="tech-tag">Node.js</span><span class="tech-tag">OpenAPI</span><span class="tech-tag">React</span><span class="tech-tag">PostgreSQL</span></div>
-                    </article>
-                    <article class="card">
-                        <span class="difficulty-badge difficulty-advanced" style="align-self: flex-start;">Advanced</span>
-                        <h3>Clinical trial matching engine</h3>
-                        <p>Match participants to relevant trials from ClinicalTrials.gov using medical history, genetics and treatment, with privacy-preserving computation and a clinician-facing interface.</p>
-                        <div class="tech-stack card-foot"><span class="tech-tag">Python</span><span class="tech-tag">Machine learning</span><span class="tech-tag">Flask</span></div>
-                    </article>
+                    <h3>MOVR DataHub Python package, version 1.0 and a JOSS paper</h3>
+                    <p>Repository: <code>movr-datahub-analytics</code>. The package exists today as version 0.1.0, with an MIT license, tests and CI, but it was built around raw registry exports that researchers never receive, and it is not yet on PyPI. This project turns it into the standard way to load and analyze the data release MDA sends researchers, and submits it to the <a href="https://joss.theoj.org/" target="_blank" rel="noopener">Journal of Open Source Software</a>.</p>
+                    <div class="project-facts"><span><b>Size</b> large, about 350 hours</span><span><b>Mentors</b> Andre Paredes, Jessica Waits</span><span><b>Skills</b> Python, pandas, packaging, pytest, documentation</span></div>
                 </div>
+                <div class="card-body">
+                    <div class="grid-2" style="gap: var(--space-6);">
+                        <div>
+                            <h4>Expected outcomes</h4>
+                            <ul class="check-list feature-list" style="margin-top: var(--space-3); columns: 1;">
+                                <li>Load a Release 1.0 package, its data tables and companion tables, in one call</li>
+                                <li>Count participants the way the Data Guide does, with <code>MDA_Person_ID</code>, and filter on <code>USNDR_History</code></li>
+                                <li>A small synthetic release bundled with the package, so tests and examples run anywhere</li>
+                                <li>Every test passing in CI, and a documentation site</li>
+                                <li>Version 1.0 on PyPI</li>
+                                <li>A JOSS paper, written with the mentors</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4>Proposed usage</h4>
+                            <pre style="margin-top: var(--space-3);"><code>pip install movr-datahub-analytics
+
+import movr
+
+release = movr.load_release(movr.sample_release())
+people = release.participants()      # one row per participant
+movr_only = people[people.USNDR_History == "No"]
+visits = release.visits(include_usndr=False)
+print(len(people), len(movr_only), len(visits))</code></pre>
+                            <p style="font-size: 0.875rem; color: var(--muted);">This is the interface the project builds. It doesn't exist yet.</p>
+                        </div>
+                    </div>
+                    <div class="tech-stack">
+                        <span class="tech-tag">Python</span><span class="tech-tag">pandas</span><span class="tech-tag">PyArrow</span><span class="tech-tag">pytest</span><span class="tech-tag">PyPI packaging</span><span class="tech-tag">JOSS</span>
+                    </div>
+                    <div class="btn-group">
+                        <a href="https://github.com/OpenMOVR/movr-datahub-analytics" class="btn btn-primary btn-sm" target="_blank" rel="noopener">GitHub repository</a>
+                        <a href="docs/movr-datahub-analytics.html" class="btn btn-outline btn-sm">Package docs</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Project 2 -->
+            <article class="card project-card">
+                <div class="card-header">
+                    <div class="project-meta">
+                        <span class="pill pill-soon">Project 2</span>
+                        <span class="difficulty-badge difficulty-beginner">Beginner friendly</span>
+                    </div>
+                    <h3>Synthetic MOVR data and Jupyter notebook tutorials</h3>
+                    <p>Researchers learn fastest from worked examples, and contributors can't use real participant data. This project builds a synthetic dataset with the same tables and columns as Release 1.0, generated from the public data dictionary, then a set of notebooks that teach the analyses researchers ask about most.</p>
+                    <div class="project-facts"><span><b>Size</b> medium, about 175 hours</span><span><b>Mentors</b> Andre Paredes, with Jessica Waits for clinical context</span><span><b>Skills</b> Python, pandas, Jupyter, basic statistics, plotting</span></div>
+                </div>
+                <div class="card-body">
+                    <div class="grid-2" style="gap: var(--space-6);">
+                        <div>
+                            <h4>Expected outcomes</h4>
+                            <ul class="check-list" style="margin-top: var(--space-3);">
+                                <li>A synthetic generator that matches the Release 1.0 tables and contains no real participant</li>
+                                <li>8 to 10 notebooks, for example counting participants, MOVR Data Hub only, follow-up time, ALSFRS-R over time and ambulatory status</li>
+                                <li>Notebooks that run in CI and open in Colab or Binder</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4>Why it matters</h4>
+                            <p style="margin-top: var(--space-3);">Project 1 uses the synthetic data for its tests and docs, and every future contributor can start without a data use agreement.</p>
+                        </div>
+                    </div>
+                    <div class="tech-stack">
+                        <span class="tech-tag">Python</span><span class="tech-tag">Jupyter</span><span class="tech-tag">pandas</span><span class="tech-tag">Matplotlib</span><span class="tech-tag">Synthetic data</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Project 3 -->
+            <article class="card project-card">
+                <div class="card-header">
+                    <div class="project-meta">
+                        <span class="pill pill-live">Project 3, live app v1.0.0</span>
+                        <span class="difficulty-badge difficulty-intermediate">Intermediate</span>
+                    </div>
+                    <h3>OpenMOVR App, data dictionary and release explorer</h3>
+                    <p>Repository: <code>openmovr-app</code>. A deployed Streamlit app that publishes aggregate figures from Release 1.0. Contributions go live and are used right away.</p>
+                    <div class="project-facts"><span><b>Size</b> medium, about 175 hours</span><span><b>Mentor</b> Andre Paredes</span><span><b>Skills</b> Python, Streamlit, Plotly, accessibility</span></div>
+                </div>
+                <div class="card-body">
+                    <div class="grid-2" style="gap: var(--space-6);">
+                        <div>
+                            <h4>Already in place</h4>
+                            <ul class="check-list" style="margin-top: var(--space-3);">
+                                <li>Data Release 1.0 page, Community Snapshot and Disease Explorer</li>
+                                <li>Curated data dictionary of 1,024 fields with coverage by disease</li>
+                                <li>No published count from 1 to 10</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4>Expected outcomes</h4>
+                            <ul class="check-list" style="margin-top: var(--space-3);">
+                                <li>A faster, searchable data dictionary that links each field to the release tables</li>
+                                <li>A view that compares releases as 1.1 and later arrive</li>
+                                <li>Accessibility fixes and automated page tests</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="tech-stack">
+                        <span class="tech-tag">Python</span><span class="tech-tag">Streamlit</span><span class="tech-tag">Plotly</span><span class="tech-tag">pandas</span>
+                    </div>
+                    <div class="btn-group">
+                        <a href="https://openmovr-gen1.streamlit.app/" class="btn btn-primary btn-sm" target="_blank" rel="noopener">Open the app</a>
+                        <a href="https://github.com/OpenMOVR/openmovr-app" class="btn btn-outline btn-sm" target="_blank" rel="noopener">GitHub repository</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Other ideas -->
+            <h3 style="margin: var(--space-8) 0 var(--space-5);">Other ideas, open to your proposal</h3>
+            <div class="grid-2">
+                <article class="card">
+                    <span class="difficulty-badge difficulty-intermediate" style="align-self: flex-start;">Intermediate</span>
+                    <h3>FHIR data integration library</h3>
+                    <p>A Python library for FHIR R4 extraction and validation, mapped to MOVR's data formats, preparing for EMR integration in MOVR 2.0. Works on public FHIR test servers.</p>
+                    <div class="tech-stack card-foot"><span class="tech-tag">Python</span><span class="tech-tag">FHIR</span><span class="tech-tag">Healthcare APIs</span></div>
+                </article>
+                <article class="card">
+                    <span class="difficulty-badge difficulty-beginner" style="align-self: flex-start;">Any level</span>
+                    <h3>Your own idea</h3>
+                    <p>Have an idea that helps researchers use MOVR data? Talk to the mentors before you write the proposal. It has to work without participant data.</p>
+                    <div class="tech-stack card-foot"><span class="tech-tag">Open</span></div>
+                </article>
             </div>
-        </section>
+        </div>
+    </section>
 
-        <!-- Timeline + team -->
+    <!-- Timeline + team -->
         <section class="section">
             <div class="container">
                 <div class="grid-2" style="gap: var(--space-8); align-items: start;">
                     <div>
                         <span class="eyebrow">Program timeline</span>
                         <h2 style="margin-bottom: var(--space-3);">How the GSoC year runs</h2>
-                        <p style="margin-bottom: var(--space-6); font-size: 0.9375rem;">Typical dates, from the 2026 program. 2027 dates will be posted when Google announces them.</p>
+                        <p style="margin-bottom: var(--space-6); font-size: 0.9375rem;">2027 dates that are set. The rest will be posted when Google publishes the 2027 timeline.</p>
                         <ol class="timeline">
-                            <li class="timeline-item"><div class="timeline-date">Feb 1–19</div><h4>Organization applications</h4><p>OpenMOVR applies to take part.</p></li>
-                            <li class="timeline-item"><div class="timeline-date">Feb 26</div><h4>Organizations announced</h4><p>Google announces accepted organizations.</p></li>
-                            <li class="timeline-item"><div class="timeline-date">Mar–Apr</div><h4>Contributor applications</h4><p>Applicants propose projects and talk with mentors.</p></li>
-                            <li class="timeline-item"><div class="timeline-date">May 1</div><h4>Projects announced</h4><p>Selected contributors and projects are published.</p></li>
-                            <li class="timeline-item"><div class="timeline-date">May–Aug</div><h4>Coding period</h4><p>12+ weeks of building, with mentor support and evaluations.</p></li>
-                            <li class="timeline-item"><div class="timeline-date">Sep 8</div><h4>Final results</h4><p>Projects wrap up with final evaluations.</p></li>
+                            <li class="timeline-item"><div class="timeline-date">Jan 18</div><h4>Organization applications open</h4><p>18:00 UTC (12:00 PM Central). OpenMOVR applies to take part.</p></li>
+                            <li class="timeline-item"><div class="timeline-date">Feb 2</div><h4>Organization application deadline</h4><p>OpenMOVR's application is in.</p></li>
+                            <li class="timeline-item"><div class="timeline-date">February</div><h4>Organizations announced</h4><p>Google announces accepted organizations.</p></li>
+                            <li class="timeline-item"><div class="timeline-date">Spring</div><h4>Contributor applications</h4><p>Applicants propose projects and talk with mentors.</p></li>
+                            <li class="timeline-item"><div class="timeline-date">Summer</div><h4>Coding period</h4><p>Building, with mentor support and evaluations.</p></li>
+                            <li class="timeline-item"><div class="timeline-date">Fall</div><h4>Final results</h4><p>Projects wrap up with final evaluations.</p></li>
                         </ol>
                     </div>
 
@@ -253,7 +279,7 @@ movr.plot_progression(progression, save='analysis.png')</code></pre>
                                 <p>Program coordination, milestones, and the clinical research context and requirements behind each project.</p>
                             </div>
                             <div class="alert alert-primary">
-                                <strong>2027 capacity:</strong> to be announced. In 2026, OpenMOVR could accept one contributor, focused on the priority DataHub library project.
+                                <strong>2027 capacity:</strong> set by Google once organizations are accepted. Project 1 is filled first.
                             </div>
                         </div>
                     </div>
@@ -272,10 +298,10 @@ movr.plot_progression(progression, save='analysis.png')</code></pre>
                     <div class="card">
                         <h3>Technical skills</h3>
                         <ul class="check-list">
-                            <li>Python or JavaScript</li>
+                            <li>Python and pandas</li>
                             <li>Git and version control</li>
-                            <li>REST APIs and basic databases</li>
-                            <li><em>Bonus:</em> FHIR/HL7, machine learning, data visualization</li>
+                            <li>Jupyter, testing and packaging</li>
+                            <li><em>Bonus:</em> Streamlit, FHIR, statistics, data visualization</li>
                         </ul>
                     </div>
                     <div class="card">
