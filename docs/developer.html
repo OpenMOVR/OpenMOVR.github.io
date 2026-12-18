@@ -4,11 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Developer Docs | OpenMOVR</title>
-    <meta name="description" content="Developer documentation for OpenMOVR: the website, the OpenMOVR App, the DataHub Analytics library and the MOVR Viewer.">
+    <meta name="description" content="How to contribute code to OpenMOVR, the OpenMOVR App, the movr-datahub-analytics package and the website.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://openmovr.github.io/docs/developer.html">
     <meta property="og:title" content="Developer Docs | OpenMOVR">
-    <meta property="og:description" content="Developer documentation for OpenMOVR: the website, the OpenMOVR App, the DataHub Analytics library and the MOVR Viewer.">
+    <meta property="og:description" content="How to contribute code to OpenMOVR, the OpenMOVR App, the movr-datahub-analytics package and the website.">
     <meta property="og:image" content="https://openmovr.github.io/assets/openmovr-social.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -31,601 +31,164 @@
             <div class="container">
                 <span class="eyebrow">Developers</span>
                 <h1>Developer documentation</h1>
-                <div class="lede"><p>OpenMOVR maintains three public repositories plus research tools. Everything is on this page, and the contents list jumps to each project. New here? Start with <a href="../contribute.html">why contribute</a>.</p></div>
+                <div class="lede"><p>How to contribute code to OpenMOVR. Read <a href="#start-here" style="color: var(--gold);">Start here</a> first, then go to the repository you want to work on.</p></div>
             </div>
         </section>
 
         <div class="container">
-                <aside class="gsoc-callout">
-                    <span class="gsoc-callout-label">Google Summer of Code 2027</span>
-                    <h3>OpenMOVR is applying as a mentoring organization</h3>
-                    <p>Organization applications open January 18, 2027 and close February 2, 2027. Three projects are open now, the MOVR DataHub Python package with a JOSS paper, synthetic data with Jupyter notebook tutorials, and the OpenMOVR App. Contributors never see participant data.</p>
-                    <a href="../gsoc.html#gsoc-2027" class="btn btn-accent btn-sm">See the GSoC 2027 projects &rarr;</a>
-                </aside>
+            <div class="notice-strip">
+                <span><strong>Google Summer of Code 2027.</strong> OpenMOVR is applying as a mentoring organization. Organization applications run January 18 to February 2, 2027.</span>
+                <a href="../gsoc.html">The three projects &rarr;</a>
+            </div>
         </div>
 
         <div class="container doc-layout">
             <nav class="doc-toc" aria-label="On this page">
                 <div class="doc-toc-title">On this page</div>
                 <ol>
-                    <li><a href="#openmovr-projects">OpenMOVR Projects</a>
+                    <li><a href="#start-here">Start here</a>
                         <ol>
-                        <li><a href="#getting-started">Getting Started</a></li>
-                        <li><a href="#code-standards">Code Standards</a></li>
+                        <li><a href="#repositories">Repositories</a></li>
+                        <li><a href="#workflow">How a change gets in</a></li>
+                        <li><a href="#rules">Rules for every repository</a></li>
                         </ol>
                     </li>
-                    <li><a href="#openmovr-github-io">OpenMOVR.github.io</a>
+                    <li><a href="#data">Data you can work with</a>
                         <ol>
-                        <li><a href="#quick-start">Quick Start</a></li>
-                        <li><a href="#repository-structure">Repository Structure</a></li>
-                        <li><a href="#branch-strategy">Branch Strategy</a></li>
-                        <li><a href="#common-tasks">Common Tasks</a></li>
-                        <li><a href="#testing-checklist">Testing Checklist</a></li>
+                        <li><a href="#release-package">The release package</a></li>
                         </ol>
                     </li>
-                    <li><a href="#openmovr-app">OpenMOVR App</a>
-                        <ol>
-                        <li><a href="#quick-start-2">Quick Start</a></li>
-                        <li><a href="#features">Features</a></li>
-                        <li><a href="#architecture">Architecture</a></li>
-                        <li><a href="#deployment">Deployment</a></li>
-                        <li><a href="#data-handling">Data Handling</a></li>
-                        <li><a href="#development">Development</a></li>
-                        <li><a href="#technology-stack">Technology Stack</a></li>
-                        </ol>
-                    </li>
-                    <li><a href="#movr-datahub-analytics">movr-datahub-analytics</a>
-                        <ol>
-                        <li><a href="#quick-start-3">Quick Start</a></li>
-                        <li><a href="#key-features">Key Features</a></li>
-                        <li><a href="#cli-commands">CLI Commands</a></li>
-                        <li><a href="#development-2">Development</a></li>
-                        </ol>
-                    </li>
-                    <li><a href="#movr-viewer">MOVR Viewer</a>
-                        <ol>
-                        <li><a href="#available-tools">Available Tools</a></li>
-                        <li><a href="#upcoming-features">Upcoming Features</a></li>
-                        <li><a href="#contributing">Contributing</a></li>
-                        </ol>
-                    </li>
+                    <li><a href="#openmovr-app">OpenMOVR App</a></li>
+                    <li><a href="#movr-datahub-analytics">movr-datahub-analytics</a></li>
+                    <li><a href="#openmovr-github-io">Website</a></li>
+                    <li><a href="#movr-viewer">MOVR Viewer</a></li>
+                    <li><a href="#code-standards">Code standards</a></li>
                 </ol>
             </nav>
             <article class="doc-body">
-                <section class="doc-section" id="openmovr-projects">
-                    <h2>OpenMOVR Projects</h2>
-                    
 
-                    <div class="grid-3">
-                        <div class="card">
-                            <h3>OpenMOVR.github.io</h3>
-                            <p>The main website repository - MOVR progress, MOVR 2.0 updates, the FAQ, documentation, the GSoC program and MOVR Viewer tools.</p>
-                            <ul>
-                                <li><strong>Tech:</strong> HTML, CSS, JavaScript</li>
-                                <li><strong>Hosting:</strong> GitHub Pages</li>
-                                <li><strong>Focus:</strong> Public information, community engagement</li>
-                            </ul>
-                            <p><a href="https://github.com/OpenMOVR/OpenMOVR.github.io" target="_blank">View Repository</a></p>
-                        </div>
+                <section class="doc-section" id="start-here">
+                    <h2>Start here</h2>
+                    <p>OpenMOVR is MDA's open-source program for MOVR, its neuromuscular disease registry. We build tools that help researchers load, understand and analyze MOVR data.</p>
+                    <dl class="facts">
+                        <dt>You need</dt><dd>Python 3.10 or later and Git. HTML, CSS and JavaScript for the website.</dd>
+                        <dt>Participant data</dt><dd>You never need it, and you never get it. Every repository runs on public aggregate figures, the public data dictionary or synthetic data.</dd>
+                        <dt>Data release</dt><dd>MOVR Data Hub with USNDR Linked, Release 1.0, December 2026. 3,710 participants at 59 sites, with data to April 1, 2025. Every published figure comes from it.</dd>
+                        <dt>First step</dt><dd>Pick an issue labeled <code>good first issue</code> in any repository below.</dd>
+                        <dt>Questions</dt><dd>Open an issue in the repository, or email <a href="mailto:mdamovr@mdausa.org">mdamovr@mdausa.org</a>.</dd>
+                    </dl>
 
-                        <div class="card">
-                            <h3>OpenMOVR App</h3>
-                            <p>Interactive Streamlit dashboard for MDA MOVR Study data. Explore disease cohorts, facility distributions, and data completeness metrics. The public Community Snapshot page carries citable study-wide figures.</p>
-                            <ul>
-                                <li><strong>Tech:</strong> Python, Streamlit, Plotly</li>
-                                <li><strong>Deployment:</strong> Streamlit Cloud</li>
-                                <li><strong>Focus:</strong> Interactive analytics, visualization</li>
-                            </ul>
-                            <p><a href="https://openmovr-gen1.streamlit.app/" target="_blank">Open App</a> | <a href="https://openmovr-gen1.streamlit.app/Community_Snapshot" target="_blank">Community Snapshot</a> | <a href="https://github.com/OpenMOVR/openmovr-app" target="_blank">View Repository</a></p>
-                        </div>
+                    <h3 id="repositories">Repositories</h3>
+                    <table>
+                        <thead><tr><th>Repository</th><th>What it is</th><th>Language</th><th>State</th></tr></thead>
+                        <tbody>
+                            <tr><td><a href="https://github.com/OpenMOVR/openmovr-app" target="_blank" rel="noopener">openmovr-app</a></td><td>The public app, aggregate figures from Release 1.0</td><td>Python, Streamlit</td><td>v1.0.0, <a href="https://openmovr-gen1.streamlit.app/" target="_blank" rel="noopener">live</a></td></tr>
+                            <tr><td><a href="https://github.com/OpenMOVR/movr-datahub-analytics" target="_blank" rel="noopener">movr-datahub-analytics</a></td><td>A Python package for working with MOVR data</td><td>Python, pandas</td><td>v0.1.0, not yet on PyPI</td></tr>
+                            <tr><td><a href="https://github.com/OpenMOVR/OpenMOVR.github.io" target="_blank" rel="noopener">OpenMOVR.github.io</a></td><td>This website and the MOVR Viewer</td><td>HTML, CSS, JavaScript</td><td>Live</td></tr>
+                        </tbody>
+                    </table>
+                    <p>Good first issues: <a href="https://github.com/OpenMOVR/openmovr-app/issues?q=is%3Aopen+label%3A%22good+first+issue%22" target="_blank" rel="noopener">app</a> · <a href="https://github.com/OpenMOVR/movr-datahub-analytics/issues?q=is%3Aopen+label%3A%22good+first+issue%22" target="_blank" rel="noopener">package</a> · <a href="https://github.com/OpenMOVR/OpenMOVR.github.io/issues?q=is%3Aopen+label%3A%22good+first+issue%22" target="_blank" rel="noopener">website</a></p>
 
-                        <div class="card">
-                            <h3>movr-datahub-analytics</h3>
-                            <p>Python package for analyzing MOVR DataHub (2019-2025) registry data across seven diseases.</p>
-                            <ul>
-                                <li><strong>Tech:</strong> Python, pandas, PyArrow</li>
-                                <li><strong>Status:</strong> GSoC priority project</li>
-                                <li><strong>Focus:</strong> Data analysis, research tools</li>
-                            </ul>
-                            <p><a href="https://github.com/OpenMOVR/movr-datahub-analytics" target="_blank">View Repository</a> | <a href="movr-datahub-analytics.html">Full Documentation</a></p>
-                        </div>
+                    <h3 id="workflow">How a change gets in</h3>
+                    <ol>
+                        <li>Comment on the issue so nobody else picks it up</li>
+                        <li>Fork the repository and branch from <code>main</code>, named <code>fix/</code>, <code>feature/</code> or <code>docs/</code></li>
+                        <li>Keep the branch to one change and run the tests or preview locally</li>
+                        <li>Open a pull request into <code>main</code> that says what changed and why</li>
+                        <li>A maintainer reviews it. Checks must pass before it merges</li>
+                    </ol>
 
-                        <div class="card">
-                            <h3>MOVR Viewer</h3>
-                            <p>Web-based tools for exploring MOVR Data Dictionary fields and vendor mappings for DMD and SMA research.</p>
-                            <ul>
-                                <li><strong>Tech:</strong> HTML, CSS, JavaScript</li>
-                                <li><strong>Status:</strong> Alpha</li>
-                                <li><strong>Focus:</strong> Data exploration, field reference</li>
-                            </ul>
-                            <p><a href="../movr-viewer/index.html">Open MOVR Viewer</a></p>
-                        </div>
-                    </div>
-
-                    <h3 id="getting-started">Getting Started</h3>
-                    <div class="card">
-                        <ol>
-                            <li><strong>Choose your project</strong> - Website (HTML/CSS/JS) or Analytics (Python)</li>
-                            <li><strong>Fork the repository</strong> on GitHub</li>
-                            <li><strong>Read the CONTRIBUTING.md</strong> in each repo</li>
-                            <li><strong>Set up your environment</strong> (see each project below)</li>
-                            <li><strong>Create a feature branch</strong> and submit a PR</li>
-                        </ol>
-                    </div>
-
-                    <h3 id="code-standards">Code Standards</h3>
-                    <div class="grid-2">
-                        <div class="card">
-                            <h4>Website (HTML/CSS/JS)</h4>
-                            <ul>
-                                <li>Semantic HTML5 elements</li>
-                                <li>CSS variables for consistency</li>
-                                <li>Vanilla JavaScript (no frameworks)</li>
-                                <li>Mobile-first responsive design</li>
-                                <li>2-space indentation</li>
-                            </ul>
-                        </div>
-                        <div class="card">
-                            <h4>Analytics (Python)</h4>
-                            <ul>
-                                <li>Type hints required</li>
-                                <li>Black formatter</li>
-                                <li>MyPy type checking</li>
-                                <li>Pytest for testing</li>
-                                <li>Docstrings for public APIs</li>
-                            </ul>
-                        </div>
-                    </div>
+                    <h3 id="rules">Rules for every repository</h3>
+                    <ul>
+                        <li>No participant data, record IDs or dates of birth in code, tests, issues, screenshots or pull requests</li>
+                        <li>No published count from 1 to 10. Smaller groups are combined or withheld</li>
+                        <li>Every figure names its population and its data release</li>
+                        <li>Commit messages are short and plain, with no AI attribution lines. A check enforces this on the website</li>
+                    </ul>
                 </section>
 
-                <section class="doc-section" id="openmovr-github-io">
-                    <h2>OpenMOVR.github.io</h2>
-                    
-                    <p><a href="https://github.com/OpenMOVR/OpenMOVR.github.io" target="_blank">github.com/OpenMOVR/OpenMOVR.github.io</a></p>
+                <section class="doc-section" id="data">
+                    <h2>Data you can work with</h2>
+                    <table>
+                        <thead><tr><th>What</th><th>Where</th><th>Participant data?</th></tr></thead>
+                        <tbody>
+                            <tr><td>Aggregate figures for Release 1.0</td><td><code>openmovr-app/stats/*.json</code></td><td>No</td></tr>
+                            <tr><td>Data dictionary, 1,024 fields, with coverage by disease</td><td><code>openmovr-app/stats/curated_dictionary.json</code>, <code>field_coverage.json</code></td><td>No</td></tr>
+                            <tr><td>Synthetic tables shaped like Release 1.0</td><td>Planned, <a href="../gsoc.html">GSoC 2027 Project 2</a></td><td>No</td></tr>
+                            <tr><td>Release 1.0 itself</td><td>Sent by MDA to researchers under a data use agreement</td><td>Yes. Never in a repository</td></tr>
+                        </tbody>
+                    </table>
 
-                    <h3 id="quick-start">Quick Start</h3>
-                    <div class="card">
-                        <pre>git clone git@github.com:YOUR-USERNAME/OpenMOVR.github.io.git
-cd OpenMOVR.github.io
-
-# Run locally
-./launch.sh
-# Or: python3 -m http.server 8000
-# Visit: http://localhost:8000
-
-# Create feature branch
-git checkout -b feature/your-feature-name</pre>
-                    </div>
-
-                    <h3 id="repository-structure">Repository Structure</h3>
-                    <div class="card">
-                        <pre>OpenMOVR.github.io/
-├── index.html              # Homepage
-├── movr2.html              # MOVR 2.0: pilot recap, what's coming, front door
-├── progress.html           # MOVR progress (renders data/progress.json)
-├── front-door.html         # MOVR front door preview
-├── faq.html                # FAQ
-├── contribute.html         # Why contribute
-├── gsoc.html               # Google Summer of Code program
-├── docs/                   # Developer and library docs
-│   └── index.html          # Redirects to movr2.html
-├── pilot/                  # MOVR 2.0 pilot page (closed)
-├── movr-viewer/            # Research tools
-├── data/
-│   ├── progress.json       # Every figure on progress.html
-│   ├── front-door-today.json   # Front door, real figures
-│   └── front-door-sample.json  # Front door, sample launch view
-├── css/main.css            # The one design system
-├── js/
-│   ├── config.js           # Header navigation
-│   ├── main.js             # Navigation, mobile menu, reveal
-│   ├── header-loader.js    # Injects header and footer
-│   ├── progress.js         # Progress page renderer
-│   ├── front-door.js       # Front door renderer
-│   └── doc-toc.js          # Docs table of contents
-├── components/             # header.html, footer.html
-├── assets/                 # Images, logos
-├── BRANCH_STRATEGY.md
-├── CONTRIBUTING.md
-└── README.md</pre>
-                    </div>
-
-                    <h3 id="branch-strategy">Branch Strategy</h3>
-                    <div class="card">
-                        <p><strong>main</strong> is the only long-lived branch. It is the live site, and every push deploys it. Work happens on short-lived branches that merge into <code>main</code> by pull request and are then deleted. See <a href="https://github.com/OpenMOVR/OpenMOVR.github.io/blob/main/BRANCH_STRATEGY.md" target="_blank" rel="noopener">BRANCH_STRATEGY.md</a>.</p>
-                        <pre>git checkout main
-git pull origin main
-git checkout -b feature/your-feature
-# Make changes, commit
-git push origin feature/your-feature
-# Open a pull request into main</pre>
-                        <p>Two checks run on every push and pull request. One fails on broken internal links, and one fails on AI attribution in commit messages.</p>
-                    </div>
-
-                    <h3 id="common-tasks">Common Tasks</h3>
-                    <div class="card">
-                        <h4>Adding a New Page</h4>
-                        <ol>
-                            <li>Create HTML file in appropriate directory</li>
-                            <li>Link <code>css/main.css</code> and use its classes; avoid inline styles</li>
-                            <li>Add <code>&lt;div id="header-placeholder"&gt;&lt;/div&gt;</code> at the top of the body and <code>&lt;div id="footer-placeholder"&gt;&lt;/div&gt;</code> at the end</li>
-                            <li>Load <code>js/config.js</code>, <code>js/main.js</code> and <code>js/header-loader.js</code>, in that order</li>
-                            <li>Add the page to <code>js/config.js</code> so it appears in the navigation, and to <code>components/footer.html</code></li>
-                            <li>A page in a new subfolder needs that folder added to <code>SUBDIRS</code> in <code>header-loader.js</code></li>
-                        </ol>
-
-                        <h4>Updating Statistics</h4>
-                        <p>Every figure on <a href="../progress.html">progress.html</a> comes from <code>data/progress.json</code>. Edit the numbers and the <code>updated</code> date there; percentages are computed from the counts. Each block keeps its <code>population</code>, <code>source</code> and dates, so a figure is never published without them.</p>
-                        <p>The homepage stats are written in <code>index.html</code>, in the "MOVR Data Hub at a glance" panel, and must match the <a href="https://openmovr-gen1.streamlit.app/Community_Snapshot" target="_blank">Community Snapshot</a>.</p>
-                        <h4>Updating the front door</h4>
-                        <p><code>data/front-door-today.json</code> holds the real figures shown on <a href="../front-door.html">front-door.html</a>; <code>data/front-door-sample.json</code> holds the labeled sample view. Groups under <code>suppress_below</code> are never shown.</p>
-                    </div>
-
-                    <h3 id="testing-checklist">Testing Checklist</h3>
-                    <div class="card">
-                        <ul>
-                            <li>Test locally (<code>./launch.sh</code>)</li>
-                            <li>Test on mobile (browser dev tools)</li>
-                            <li>Check all links work</li>
-                            <li>Verify no console errors</li>
-                            <li>Update documentation if needed</li>
-                        </ul>
-                    </div>
+                    <h3 id="release-package">The release package</h3>
+                    <p>Code that reads the data should expect what researchers receive.</p>
+                    <dl class="facts">
+                        <dt>Data tables</dt><dd>One CSV per form, for example <code>demographics_maindata.csv</code> and <code>encounter_maindata.csv</code>. <code>FACPATID</code> identifies an enrollment.</dd>
+                        <dt>Participants</dt><dd><code>companion_participants.csv</code>, one row per enrollment. Count participants with <code>MDA_Person_ID</code> where <code>Count_As_Participant</code> is Yes. <code>USNDR_History</code> = No gives MOVR Data Hub only.</dd>
+                        <dt>Visits</dt><dd><code>companion_visits.csv</code>. Keep <code>Include</code> = Yes. <code>Visit_Source</code> says whether a visit is MOVR Data Hub or linked USNDR.</dd>
+                        <dt>Also included</dt><dd>Issue definitions, the data dictionary, and a manifest with counts and a checksum for every file.</dd>
+                    </dl>
                 </section>
 
                 <section class="doc-section" id="openmovr-app">
                     <h2>OpenMOVR App</h2>
-                    
-                    <p><a href="https://openmovr-gen1.streamlit.app/" target="_blank">Live App</a> | <a href="https://github.com/OpenMOVR/openmovr-app" target="_blank">github.com/OpenMOVR/openmovr-app</a> | <a href="https://github.com/OpenMOVR/openmovr-app/blob/main/CHANGELOG.md" target="_blank">Changelog</a></p>
-
-                    <div class="alert alert-primary">
-                        <h4>Interactive MDA MOVR Study Analytics Dashboard</h4>
-                        <p>Streamlit-based web application for exploring MDA MOVR Study data. Built for researchers, clinicians, and data analysts to understand disease cohorts, facility distributions, and data completeness across the MOVR registry.</p>
-                        <p>The <strong>current release is v1.0.0</strong> (2026-12-18). It carries MOVR Data Hub with USNDR Linked, Release 1.0, the same release researchers receive, and its major and minor version always match the data release. It counts 3,710 participants at 59 sites, each counted once, with linked USNDR history. USNDR data is included only for participants linked to the MOVR Data Hub. No published figure shows a count from 1 to 10, and every page names the data release and the app version. <a href="https://github.com/OpenMOVR/openmovr-app/blob/main/CHANGELOG.md" target="_blank" rel="noopener">Changelog</a>.</p>
-                    </div>
-
-                    <h3 id="quick-start-2">Quick Start</h3>
-                    <div class="card">
-                        <pre># Clone the repository
-git clone https://github.com/OpenMOVR/openmovr-app.git
+                    <dl class="facts">
+                        <dt>Version</dt><dd>v1.0.0. Its major and minor version match the data release, so app 1.0.x carries Release 1.0 and Release 1.1 ships as app 1.1.0.</dd>
+                        <dt>Runs on</dt><dd>The JSON snapshots committed in <code>stats/</code>. No data files needed.</dd>
+                        <dt>Snapshots</dt><dd>MDA generates them from the release and checks them for identifiers and small counts. Parquet files in <code>data/</code> are gitignored and never committed.</dd>
+                        <dt>Links</dt><dd><a href="https://openmovr-gen1.streamlit.app/" target="_blank" rel="noopener">Live app</a> · <a href="https://github.com/OpenMOVR/openmovr-app" target="_blank" rel="noopener">Repository</a> · <a href="https://github.com/OpenMOVR/openmovr-app/blob/main/CHANGELOG.md" target="_blank" rel="noopener">Changelog</a></dd>
+                    </dl>
+<pre>git clone https://github.com/OpenMOVR/openmovr-app.git
 cd openmovr-app
-
-# Create virtual environment
-python3 -m venv venv
-source venv/bin/activate  # Windows: venv\Scripts\activate
-
-# Install dependencies
+python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
-
-# Run locally
-streamlit run app.py
-
-# Visit http://localhost:8501</pre>
-                    </div>
-
-                    <h3 id="features">Features</h3>
-                    <div class="grid-2">
-                        <div class="card">
-                            <h4><a href="https://openmovr-gen1.streamlit.app/Community_Snapshot" target="_blank">Community Snapshot</a></h4>
-                            <ul>
-                                <li>Study-wide demographics across all seven diseases</li>
-                                <li>Health insurance overall, by disease, by disease group and by age at enrollment</li>
-                                <li>Methods covering the source field, denominators, multi-select handling and small-cell suppression</li>
-                                <li>Suggested citation, plus CSV/JSON downloads</li>
-                            </ul>
-                        </div>
-                        <div class="card">
-                            <h4>Dashboard</h4>
-                            <ul>
-                                <li>Database overview statistics</li>
-                                <li>Participant counts by disease</li>
-                                <li>Facility distribution map</li>
-                                <li>Demographics analysis</li>
-                            </ul>
-                        </div>
-                        <div class="card">
-                            <h4>Disease Explorer</h4>
-                            <ul>
-                                <li>Filter by diagnosis (DMD, SMA, ALS, LGMD, etc.)</li>
-                                <li>Real-time cohort analysis</li>
-                                <li>Age and gender distributions</li>
-                                <li>Disease subtype breakdown</li>
-                            </ul>
-                        </div>
-                        <div class="card">
-                            <h4>Data Dictionary</h4>
-                            <ul>
-                                <li>Browse MOVR data fields</li>
-                                <li>Filter by disease and form</li>
-                                <li>Data completeness metrics</li>
-                                <li>Field descriptions</li>
-                            </ul>
-                        </div>
-                        <div class="card">
-                            <h4>Clinical Analytics</h4>
-                            <ul>
-                                <li>DMD, LGMD, ALS and SMA pages</li>
-                                <li>Organized by clinical domain</li>
-                                <li>Summary tables in public snapshot mode</li>
-                                <li>Full detail requires a signed DUA</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <h3 id="architecture">Architecture</h3>
-                    <div class="card">
-                        <p>The app uses a dual-mode architecture:</p>
-                        <pre><strong>Snapshot Mode</strong> (default):
-- Uses pre-computed JSON statistics
-- No parquet files needed
-- Fast loading, limited interactivity
-- Safe for public deployment
-
-<strong>Live Mode</strong> (with data):
-- Uses parquet data files
-- Full filtering and real-time calculations
-- Complete interactivity
-- Requires data access</pre>
-
-                        <h4>Directory Structure</h4>
-                        <pre>openmovr-app/
-├── app.py                    # Main dashboard
-├── requirements.txt          # Dependencies
-├── pages/                    # Multi-page app
-│   ├── 0_Community_Snapshot.py
-│   ├── 1_Disease_Explorer.py
-│   ├── 2_Facility_View.py
-│   ├── 3_Data_Dictionary.py
-│   ├── 4_About.py
-│   ├── 5_Sign_the_DUA.py ... 7_Download_Center.py
-│   └── 8–11_{DMD,LGMD,ALS,SMA}_Clinical_Analytics.py
-├── api/                      # Data access layer
-│   ├── cohorts.py
-│   ├── stats.py
-│   ├── dmd.py, lgmd.py, als.py, sma.py
-│   ├── reports.py
-│   └── data_dictionary.py
-├── components/               # UI components
-├── config/                   # Settings & filters
-├── src/                      # Core analytics
-├── stats/                    # Pre-computed snapshots (JSON)
-├── data/                     # Parquet files (GITIGNORED)
-└── scripts/                  # Utility scripts</pre>
-                    </div>
-
-                    <h3 id="deployment">Deployment</h3>
-                    <div class="card">
-                        <h4>To Streamlit Cloud (Recommended)</h4>
-                        <ol>
-                            <li>Push to GitHub: <code>git push origin main</code></li>
-                            <li>Go to <a href="https://share.streamlit.io" target="_blank">share.streamlit.io</a></li>
-                            <li>Click "New app" and select this repo</li>
-                            <li>Set main file to <code>app.py</code></li>
-                            <li>Click "Deploy"</li>
-                        </ol>
-                        <p><strong>Default URL:</strong> <code>openmovr-app.streamlit.app</code></p>
-                        <p><strong>Custom Domain:</strong> Configure in Streamlit Cloud settings</p>
-                    </div>
-
-                    <h3 id="data-handling">Data Handling</h3>
-                    <div class="card">
-                        <p><strong>Snapshots (stats/*.json)</strong></p>
-                        <ul>
-                            <li>Pre-computed aggregate statistics</li>
-                            <li>No PHI - safe to commit and deploy</li>
-                            <li>Updated manually when data changes</li>
-                        </ul>
-
-                        <p><strong>Parquet Files (data/*.parquet)</strong></p>
-                        <ul>
-                            <li>Raw registry data (may contain PHI)</li>
-                            <li>.gitignored - never commit to public repos</li>
-                            <li>For private deployment with full interactivity</li>
-                        </ul>
-
-                        <p><strong>Regenerating Snapshots:</strong></p>
-                        <pre>python scripts/generate_stats_snapshot.py   # includes community_profile
-python scripts/generate_{dmd,lgmd,als,sma}_snapshot.py
-python scripts/generate_curated_dictionary.py</pre>
-                    </div>
-
-                    <h3 id="development">Development</h3>
-                    <div class="card">
-                        <h4>Adding a New Disease Page</h4>
-                        <ol>
-                            <li>Create <code>scripts/generate_{disease}_snapshot.py</code></li>
-                            <li>Create <code>api/{disease}.py</code> with API class</li>
-                            <li>Create <code>pages/X_{Disease}_Clinical_Analytics.py</code></li>
-                            <li>Update <code>api/__init__.py</code> exports</li>
-                        </ol>
-
-                        <h4>GSoC 2027, Project 3</h4>
-                        <p>The OpenMOVR App is <a href="../gsoc.html#gsoc-2027">GSoC 2027 Project 3</a>, a searchable data dictionary and release explorer. The app carries MOVR Data Hub with USNDR Linked, Release 1.0, and its version always matches the data release.</p>
-
-                        <h4>Testing Locally</h4>
-                        <pre># With virtual env activated
-streamlit run app.py
-
-# App opens at localhost:8501
-# Changes auto-reload</pre>
-
-                        <h4>Code Standards</h4>
-                        <ul>
-                            <li>Type hints for function signatures</li>
-                            <li>Docstrings for public APIs</li>
-                            <li>Black formatter for consistency</li>
-                            <li>API facade pattern for data access</li>
-                        </ul>
-                    </div>
-
-                    <h3 id="technology-stack">Technology Stack</h3>
-                    <div class="grid-2">
-                        <div class="card">
-                            <h4>Framework</h4>
-                            <ul>
-                                <li><strong>Streamlit</strong> - Web framework</li>
-                                <li><strong>Plotly</strong> - Interactive charts</li>
-                                <li><strong>Pandas</strong> - Data manipulation</li>
-                            </ul>
-                        </div>
-                        <div class="card">
-                            <h4>Data</h4>
-                            <ul>
-                                <li><strong>PyArrow</strong> - Parquet support</li>
-                                <li><strong>JSON</strong> - Snapshots</li>
-                                <li><strong>YAML</strong> - Configuration</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <p><strong>For complete details</strong> see the <a href="https://github.com/OpenMOVR/openmovr-app" target="_blank">README.md</a> and <a href="https://github.com/OpenMOVR/openmovr-app/blob/main/ARCHITECTURE.md" target="_blank">ARCHITECTURE.md</a> in the repository.</p>
+streamlit run app.py          # http://localhost:8501</pre>
+                    <p>Pages call the API layer in <code>api/</code>, which reads the snapshots. Shared pieces are in <code>components/</code>, settings and the release name in <code>config/settings.py</code>. Pages under "DUA required" need an access key.</p>
                 </section>
 
                 <section class="doc-section" id="movr-datahub-analytics">
                     <h2>movr-datahub-analytics</h2>
-                    
-                    <p><a href="https://github.com/OpenMOVR/movr-datahub-analytics" target="_blank">github.com/OpenMOVR/movr-datahub-analytics</a> | <a href="movr-datahub-analytics.html">Full Documentation</a></p>
-
-                    <div class="alert alert-primary">
-                        <h4>GSoC 2027, Project 1 (priority)</h4>
-                        <p>Version 1.0 of this package, built around the Release 1.0 package researchers receive, published on PyPI and submitted to the Journal of Open Source Software. See <a href="../gsoc.html#gsoc-2027">the GSoC 2027 projects</a>.</p>
-                    </div>
-
-                    <h3 id="quick-start-3">Quick Start</h3>
-                    <div class="card">
-                        <pre># Clone the repository
-git clone https://github.com/OpenMOVR/movr-datahub-analytics.git
+                    <dl class="facts">
+                        <dt>State</dt><dd>v0.1.0, MIT license, CI on GitHub Actions. Not yet on PyPI.</dd>
+                        <dt>Works today</dt><dd>Packaging, the CLI structure and the test suite. One test fails, and fixing it is a good first issue.</dd>
+                        <dt>Needs MDA data</dt><dd><code>movr convert</code>, <code>validate</code> and <code>summary</code> read MDA's internal registry exports, which aren't public. They don't read the Release 1.0 package yet.</dd>
+                        <dt>Next</dt><dd>Version 1.0 reads the release package and goes to PyPI and the Journal of Open Source Software. That is <a href="../gsoc.html">GSoC 2027 Project 1</a>.</dd>
+                    </dl>
+<pre>git clone https://github.com/OpenMOVR/movr-datahub-analytics.git
 cd movr-datahub-analytics
-
-# Create virtual environment
-python3 -m venv .venv
-source .venv/bin/activate  # Windows: .venv\Scripts\activate
-
-# Install with all dependencies
-pip install -e ".[dev,viz,notebooks]"
-
-# Setup configuration
-movr setup
-
-# Verify installation
-movr --help</pre>
-                    </div>
-
-                    <h3 id="key-features">Key Features</h3>
-                    <div class="grid-2">
-                        <div class="card">
-                            <h4>Data Pipeline</h4>
-                            <ul>
-                                <li>Excel to Parquet conversion</li>
-                                <li>YAML-configurable wrangling rules</li>
-                                <li>Audit logging</li>
-                            </ul>
-                        </div>
-                        <div class="card">
-                            <h4>Analysis Tools</h4>
-                            <ul>
-                                <li>Cohort management</li>
-                                <li>Descriptive analytics</li>
-                                <li>Data dictionary search</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <h3 id="cli-commands">CLI Commands</h3>
-                    <div class="card">
-                        <pre># Setup configuration
-movr setup
-
-# Convert Excel to Parquet
-movr convert
-
-# Validate data quality
-movr validate
-
-# View statistics
-movr summary --registry datahub --metric all
-
-# Search data dictionary
-movr dictionary search "age"
-movr dictionary search "medication" --diseases "DMD,SMA"</pre>
-                    </div>
-
-                    <h3 id="development-2">Development</h3>
-                    <div class="card">
-                        <pre># Run tests
+python3 -m venv .venv && source .venv/bin/activate
+pip install -e ".[dev]"
 pytest
+movr --help</pre>
+                    <p>Commands, structure and contributing are in the <a href="movr-datahub-analytics.html">package docs</a>.</p>
+                </section>
 
-# Format code
-black src/ tests/
-
-# Type checking
-mypy src/
-
-# Pre-commit hooks
-pre-commit install
-pre-commit run --all-files</pre>
-                    </div>
-
-                    <p><strong>For complete documentation</strong> including architecture, API reference, and contribution guidelines, see the <a href="movr-datahub-analytics.html">DataHub Analytics Documentation</a>.</p>
+                <section class="doc-section" id="openmovr-github-io">
+                    <h2>Website</h2>
+                    <dl class="facts">
+                        <dt>Hosting</dt><dd>GitHub Pages. Every merge to <code>main</code> deploys.</dd>
+                        <dt>Checks</dt><dd>Every pull request is checked for broken internal links and anchors, and for AI attribution in commit messages.</dd>
+                        <dt>Figures</dt><dd><code>data/progress.json</code> holds every figure on the progress page, each with its population, source and dates. The home page panel must match the app.</dd>
+                    </dl>
+<pre>git clone https://github.com/OpenMOVR/OpenMOVR.github.io.git
+cd OpenMOVR.github.io
+python3 -m http.server 8000   # http://localhost:8000</pre>
+                    <p>To add a page, link <code>css/main.css</code>, add the header and footer placeholders, load <code>js/config.js</code>, <code>js/main.js</code> and <code>js/header-loader.js</code> in that order, and add the page to <code>js/config.js</code>. Branch rules are in <a href="https://github.com/OpenMOVR/OpenMOVR.github.io/blob/main/BRANCH_STRATEGY.md" target="_blank" rel="noopener">BRANCH_STRATEGY.md</a>.</p>
                 </section>
 
                 <section class="doc-section" id="movr-viewer">
                     <h2>MOVR Viewer</h2>
-                    
-                    <p><a href="../movr-viewer/index.html">Open MOVR Viewer</a></p>
-
-                    <div class="alert alert-info">
-                        <p><strong>Status:</strong> Alpha - Tools for exploring MOVR Data Dictionary fields and vendor mappings.</p>
-                    </div>
-
-                    <h3 id="available-tools">Available Tools</h3>
-                    <div class="grid-2">
-                        <div class="card">
-                            <h4>Dictionary Viewer</h4>
-                            <p>Browse and search MOVR Data Dictionary fields. Filter by disease (DMD, SMA) and view field details including data types, descriptions, and valid values.</p>
-                            <ul>
-                                <li><strong>512</strong> DMD fields</li>
-                                <li><strong>412</strong> SMA fields</li>
-                            </ul>
-                            <p><a href="../movr-viewer/data_dictionary_viewer.html">Open Dictionary Viewer</a></p>
-                        </div>
-                        <div class="card">
-                            <h4>Vendor Mapping</h4>
-                            <p>Review vendor mapping coverage for MOVR variables. See field mapping status and coverage percentages across different data sources.</p>
-                            <p><em>Coming soon</em></p>
-                        </div>
-                    </div>
-
-                    <h3 id="upcoming-features">Upcoming Features</h3>
-                    <div class="card">
-                        <p>The following tools are planned for future development:</p>
-                        <ul>
-                            <li><strong>DMD Data Viewer:</strong> De-identified DMD registry data exploration</li>
-                            <li><strong>SMA Data Viewer:</strong> De-identified SMA registry data exploration</li>
-                        </ul>
-                        <p>These are not GSoC 2027 projects. The 2027 projects are on the <a href="../gsoc.html#gsoc-2027">GSoC page</a>.</p>
-                    </div>
-
-                    <h3 id="contributing">Contributing</h3>
-                    <div class="card">
-                        <p>MOVR Viewer is part of the OpenMOVR.github.io repository. To contribute:</p>
-                        <pre>git clone git@github.com:YOUR-USERNAME/OpenMOVR.github.io.git
-cd OpenMOVR.github.io
-
-# Create a feature branch from main
-git checkout main
-git pull origin main
-git checkout -b feature/viewer-enhancement
-
-# Make changes in the movr-viewer/ directory
-# Open a pull request into main</pre>
-                    </div>
+                    <p>Browser tools in the website repository, under <code>movr-viewer/</code>. The <a href="../movr-viewer/data_dictionary_viewer.html">dictionary viewer</a> lets you search the DMD (512) and SMA (412) data dictionary fields. It is an alpha.</p>
                 </section>
 
-                <div class="alert alert-info doc-section">
-                    <h3>Questions?</h3>
-                    <p>Technical: <a href="mailto:andre.paredes@ymail.com">andre.paredes@ymail.com</a> · MDA: <a href="mailto:mdamovr@mdausa.org">mdamovr@mdausa.org</a></p>
-                </div>
+                <section class="doc-section" id="code-standards">
+                    <h2>Code standards</h2>
+                    <dl class="facts">
+                        <dt>Python</dt><dd>Type hints on public functions, docstrings, Black formatting, pytest.</dd>
+                        <dt>Website</dt><dd>Semantic HTML, the classes and variables in <code>css/main.css</code> instead of inline styles, plain JavaScript with no framework.</dd>
+                        <dt>Writing</dt><dd>Say participant, not patient. Use American English.</dd>
+                    </dl>
+                </section>
+
             </article>
         </div>
     </main>
