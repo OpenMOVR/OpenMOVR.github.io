@@ -10,7 +10,7 @@
     },
     {
       "when": "2025 – 2026",
-      "title": "MOVR 2.0 pilot",
+      "title": "MOVR Data Platform (MOVR 2.0) pilot",
       "status": "done",
       "text": "Families living with SMA, DMD and LGMD tested competing platforms side by side. Enrollment is closed."
     },
@@ -18,19 +18,19 @@
       "when": "2026",
       "title": "Technology partner selected",
       "status": "done",
-      "text": "MDA selected a technology partner for MOVR 2.0, informed by the pilot."
+      "text": "MDA selected a technology partner for the MOVR Data Platform, informed by the pilot."
     },
     {
       "when": "Q1 2027",
-      "title": "MOVR 2.0 recruitment opens",
+      "title": "MOVR Data Platform recruitment opens",
       "status": "next",
-      "text": "Recruitment for the full MOVR 2.0 launch opens. The disease communities included will be announced with it."
+      "text": "Recruitment for the full MOVR Data Platform launch opens. The disease communities included will be announced with it."
     }
   ],
   "pilot": {
-    "title": "MOVR 2.0 pilot evaluation",
-    "intro": "In this pilot evaluation phase, families living with SMA, DMD and LGMD walked through every step of joining MOVR 2.0 from home, on three platforms run side by side. Enrollment is closed.",
-    "population": "Participants in the MOVR 2.0 pilot evaluation phase (SMA, DMD and LGMD), 2025 – 2026. Pilot participant counts are shown as ranges",
+    "title": "MOVR Data Platform pilot evaluation",
+    "intro": "In this pilot evaluation phase, families living with SMA, DMD and LGMD walked through every step of joining the MOVR Data Platform from home, on three platforms run side by side. Enrollment is closed.",
+    "population": "Participants in the MOVR Data Platform pilot evaluation phase (SMA, DMD and LGMD), 2025 – 2026. Pilot participant counts are shown as ranges",
     "source": "MOVR team pilot records, reported November 2026",
     "stats": [
       {

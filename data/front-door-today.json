@@ -4,7 +4,7 @@
   "title": "What's in MOVR today",
   "as_of": "2026-11-19",
   "suppress_below": 10,
-  "intro": "MOVR 2.0 recruitment opens in Q1 2027. Until then, this shows what MOVR already holds.",
+  "intro": "MOVR Data Platform (MOVR 2.0) recruitment opens in Q1 2027. Until then, this shows what MOVR already holds.",
   "modalities": [
     { "id": "ehr",    "name": "Health records",    "status": "launch" },
     { "id": "docs",   "name": "Medical documents", "status": "launch" },
@@ -16,8 +16,8 @@
   ],
   "kpis": [
     { "value": "3,710", "label": "MOVR Data Hub participants" },
-    { "value": "100+", "label": "MOVR 2.0 pilot participants consented" },
-    { "value": "Q1 2027", "label": "MOVR 2.0 recruitment opens" }
+    { "value": "100+", "label": "MOVR Data Platform pilot participants consented" },
+    { "value": "Q1 2027", "label": "MOVR Data Platform recruitment opens" }
   ],
   "bars_title": "MOVR Data Hub participants by disease",
   "diseases": [
@@ -29,5 +29,5 @@
     { "name": "BMD",   "participants": 171 },
     { "name": "Pompe", "participants": 37 }
   ],
-  "footnote": "MOVR Data Hub: MOVR Data Hub with USNDR Linked, Release 1.0 (December 2026). Participants with a visit from January 1, 2019, each counted once, with linked USNDR history. Data to April 1, 2025, OpenMOVR App v1.0.0. Pilot: MOVR 2.0 pilot participants, SMA, DMD and LGMD, 2025 to 2026, shown as a range."
+  "footnote": "MOVR Data Hub: MOVR Data Hub with USNDR Linked, Release 1.0 (December 2026). Participants with a visit from January 1, 2019, each counted once, with linked USNDR history. Data to April 1, 2025, OpenMOVR App v1.0.0. Pilot: MOVR Data Platform pilot participants, SMA, DMD and LGMD, 2025 to 2026, shown as a range."
 }

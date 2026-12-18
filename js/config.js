@@ -6,7 +6,7 @@ const movrConfig = {
     navigation: [
         { label: "Progress", href: "progress.html" },
         {
-            label: "MOVR 2.0",
+            label: "MOVR Data Platform",
             href: "movr2.html",
             dropdown: [
                 { label: "Pilot highlights", href: "movr2.html#pilot", description: "First principles from the pilot" },

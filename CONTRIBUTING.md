@@ -80,7 +80,7 @@ OpenMOVR.github.io/
 │   ├── index.html          # Redirects to movr2.html
 │   ├── developer.html      # Developer docs
 │   └── movr-datahub-analytics.html
-├── pilot/                  # MOVR 2.0 pilot page (closed)
+├── pilot/                  # MOVR Data Platform (MOVR 2.0) pilot page (closed)
 │   ├── index.html
 │   └── script.js
 ├── movr-viewer/            # MOVR Viewer
@@ -105,7 +105,7 @@ OpenMOVR.github.io/
 ### PR Title Format
 
 Use clear, descriptive titles:
-- `docs: Add FAQ section for MOVR 2.0 timeline`
+- `docs: Add FAQ section for MOVR Data Platform timeline`
 - `viewer: Fix search filter on mobile`
 - `gsoc: Update 2026 project descriptions`
 
@@ -175,7 +175,7 @@ Google Summer of Code program:
 
 ### Pilot page (`pilot/`, closed)
 
-The closed MOVR 2.0 pilot page, kept as a record:
+The closed MOVR Data Platform pilot page, kept as a record:
 - `pilot/index.html` and `pilot/index-es.html` - English and Spanish pages
 - Never commit participant data
 
