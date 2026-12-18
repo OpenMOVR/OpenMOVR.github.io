@@ -128,7 +128,7 @@
 import movr
 
 release = movr.load_release(movr.sample_release())
-people = release.participants()      # one row per participant
+people = release.participants()
 movr_only = people[people.USNDR_History == "No"]
 visits = release.visits(include_usndr=False)
 print(len(people), len(movr_only), len(visits))</code></pre>
