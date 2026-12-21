@@ -101,7 +101,7 @@
       },
       {
         "value": 13006,
-        "label": "clinical encounters"
+        "label": "visits"
       },
       {
         "value": 59,
@@ -109,7 +109,7 @@
       },
       {
         "value": 1793,
-        "label": "with 3 or more encounters",
+        "label": "with 3 or more visits",
         "detail": "48% of 3,710 participants"
       }
     ],

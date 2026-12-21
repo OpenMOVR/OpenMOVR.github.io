@@ -2,8 +2,8 @@
   "_note": "Front door, today view. Real figures MDA already holds. Every number must match data/progress.json.",
   "sample": false,
   "title": "What's in MOVR today",
-  "as_of": "2026-11-19",
-  "suppress_below": 10,
+  "as_of": "2026-12-17",
+  "suppress_below": 11,
   "intro": "MOVR Data Platform (MOVR 2.0) recruitment opens in Q1 2027. Until then, this shows what MOVR already holds.",
   "modalities": [
     { "id": "ehr",    "name": "Health records",    "status": "launch" },
